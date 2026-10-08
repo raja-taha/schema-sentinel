@@ -1,6 +1,4 @@
 # Environment
-.env
-.env.local
 .env.*.local
 
 # Python
@@ -30,7 +28,6 @@ yarn-error.log*
 
 # IDE / OS
 .idea/
-.vscode/
 *.swp
 .DS_Store
 Thumbs.db
@@ -39,3 +36,7 @@ Thumbs.db
 *.log
 tmp/
 .cache/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

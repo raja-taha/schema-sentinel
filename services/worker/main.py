@@ -36,6 +36,8 @@ from app.db.session import AsyncSessionLocal
 from app.services import analysis_service
 from app.services.redis_state import get_redis
 
+import utils.transport
+import utils.session
 logger = get_logger("worker")
 
 
