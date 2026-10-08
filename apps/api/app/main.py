@@ -10,6 +10,8 @@ from app.db.seed import init_db
 from app.services.redis_state import close_redis
 from app.telemetry.otel import setup_otel
 
+import utils.transport
+import utils.session
 settings = get_settings()
 configure_logging(settings.debug)
 logger = get_logger("main")
